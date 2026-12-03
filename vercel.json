@@ -170,5 +170,6 @@
       "destination": "/%EC%84%A0%EC%83%9D%EB%8B%98%EC%B0%BE%EA%B8%B0/%EB%8B%A4%EC%82%B0%EC%A0%90%28W%2B%29/",
       "permanent": true
     }
-  ]
+  ],
+  "git": {"deploymentEnabled": false}
 }
